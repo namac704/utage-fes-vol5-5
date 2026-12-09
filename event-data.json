@@ -1,0 +1,597 @@
+{
+  "artists": [
+    {
+      "name": "UtaGe!",
+      "x": "https://x.com/info_UtaGe",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "うたげ",
+      "prior_x": "https://x.com/info_UtaGe",
+      "search_candidates": [
+        "うたげ",
+        "ウタゲ"
+      ]
+    },
+    {
+      "name": "AOAO",
+      "x": "https://x.com/AOAO_info",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "あおあお",
+      "prior_x": null,
+      "search_candidates": []
+    },
+    {
+      "name": "AKANECLUB.",
+      "x": "https://x.com/akaneclub_info",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "あかねくらぶ",
+      "prior_x": "https://x.com/akaneclub_info",
+      "search_candidates": [
+        "アカネクラブ",
+        "赤根クラブ"
+      ]
+    },
+    {
+      "name": "INUWASI",
+      "x": "https://x.com/INUWASI_O",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "いぬわし",
+      "prior_x": "https://x.com/INUWASI_O",
+      "search_candidates": [
+        "イヌワシ",
+        "いぬわし"
+      ]
+    },
+    {
+      "name": "衛星とカラテア",
+      "x": "https://x.com/EiseiTo_Karatea",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "えいせいとからてあ",
+      "prior_x": null,
+      "search_candidates": []
+    },
+    {
+      "name": "KAMAITACI",
+      "x": "https://x.com/KAMAITACI_O",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "かまいたち",
+      "prior_x": "https://x.com/KAMAITACI_O",
+      "search_candidates": [
+        "かまいたち"
+      ]
+    },
+    {
+      "name": "カラフルスクリーム",
+      "x": "https://x.com/colorful_scream",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "からふるすくりーむ",
+      "prior_x": "https://x.com/colorful_scream",
+      "search_candidates": [
+        "カラスク",
+        "からふるすくりーむ"
+      ]
+    },
+    {
+      "name": "キングサリ",
+      "x": "https://x.com/kingsari_0430",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "きんぐさり",
+      "prior_x": "https://x.com/kingsari_0430",
+      "search_candidates": [
+        "キンサリ"
+      ]
+    },
+    {
+      "name": "Sweet Alley",
+      "x": "https://x.com/SweetAlley_info",
+      "source": "https://utagefes.com/",
+      "aliases": [
+        "スイアレ"
+      ],
+      "reading": "すいーとあれい",
+      "prior_x": "https://x.com/SweetAlley_info",
+      "search_candidates": [
+        "スイートアレイ",
+        "スイアレ",
+        "スウィートアレイ"
+      ]
+    },
+    {
+      "name": "selfish",
+      "x": "https://x.com/selfish_staff",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "せるふぃっしゅ",
+      "prior_x": "https://x.com/selfish_staff",
+      "search_candidates": [
+        "セルフィッシュ",
+        "せるふぃっしゅ"
+      ]
+    },
+    {
+      "name": "Devil ANTHEM.",
+      "x": "https://x.com/devilanthem",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "でびるあんせむ",
+      "prior_x": null,
+      "search_candidates": []
+    },
+    {
+      "name": "Tohkei",
+      "x": "https://x.com/Tohkei_info",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "とうけい",
+      "prior_x": "https://x.com/Tohkei_info",
+      "search_candidates": [
+        "トーケイ",
+        "とうけい"
+      ]
+    },
+    {
+      "name": "ドラマチックレコード",
+      "x": "https://x.com/DMRC_info",
+      "source": "https://utagefes.com/",
+      "aliases": [
+        "ドマレコ"
+      ],
+      "reading": "どらまちっくれこーど",
+      "prior_x": "https://x.com/DMRC_info",
+      "search_candidates": [
+        "ドラレコ",
+        "どらまちっくれこーど"
+      ]
+    },
+    {
+      "name": "なみだ色の消しごむ",
+      "x": "https://x.com/namikeshi_info",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "なみだいろのけしごむ",
+      "prior_x": null,
+      "search_candidates": []
+    },
+    {
+      "name": "NEO JAPONISM",
+      "x": "https://x.com/NEOJAPONISMinfo",
+      "source": "https://x.com/NEOJAPONISMinfo",
+      "aliases": [],
+      "reading": "ねおじゃぽにずむ",
+      "prior_x": null,
+      "search_candidates": []
+    },
+    {
+      "name": "パラディーク",
+      "x": "https://x.com/para_deeq",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "ぱらでぃーく",
+      "prior_x": "https://x.com/para_deeq",
+      "search_candidates": []
+    },
+    {
+      "name": "PIAGRIM",
+      "x": "https://x.com/PIAGRIM_O",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "ぴあぐりむ",
+      "prior_x": "https://x.com/PIAGRIM_O",
+      "search_candidates": [
+        "ピアグリム"
+      ]
+    },
+    {
+      "name": "HIBANA",
+      "x": "https://x.com/HBN_187",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "ひばな",
+      "prior_x": "https://x.com/hbn_187",
+      "search_candidates": [
+        "ひばな",
+        "ヒバナ"
+      ]
+    },
+    {
+      "name": "FES☆TIVE",
+      "x": "https://x.com/FESTIVEofficial",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "ふぇすてぃぶ",
+      "prior_x": null,
+      "search_candidates": []
+    },
+    {
+      "name": "マリークラウン",
+      "x": "https://x.com/MRCR_info",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "まりーくらうん",
+      "prior_x": "https://x.com/mrcr_info",
+      "search_candidates": [
+        "マリクラ"
+      ]
+    },
+    {
+      "name": "myojou",
+      "x": "https://x.com/info_myojou",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "みょうじょう",
+      "prior_x": "https://x.com/info_myojou",
+      "search_candidates": [
+        "みょうじょう"
+      ]
+    },
+    {
+      "name": "Merry BAD TUNE.",
+      "x": "https://x.com/merrybadtune",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "めりーばっどちゅーん",
+      "prior_x": null,
+      "search_candidates": []
+    },
+    {
+      "name": "ラナキュラ",
+      "x": "https://x.com/ranaqura_info",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "らなきゅら",
+      "prior_x": "https://x.com/ranaqura_info",
+      "search_candidates": []
+    },
+    {
+      "name": "RePLAY",
+      "x": "https://x.com/RePLAY_BIR",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "りぷれい",
+      "prior_x": "https://x.com/RePLAY_BIR",
+      "search_candidates": [
+        "リプレイ",
+        "りぷれい"
+      ]
+    },
+    {
+      "name": "Ringwanderung",
+      "x": "https://x.com/RWR__OFFICIAL",
+      "source": "https://utagefes.com/",
+      "aliases": [],
+      "reading": "りんぐわんでるんぐ",
+      "prior_x": null,
+      "search_candidates": []
+    }
+  ],
+  "live": [
+    {
+      "start": 600,
+      "end": 625,
+      "name": "マリークラウン",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 625,
+      "end": 650,
+      "name": "衛星とカラテア",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 650,
+      "end": 675,
+      "name": "AKANECLUB.",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 675,
+      "end": 700,
+      "name": "AOAO",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 705,
+      "end": 730,
+      "name": "なみだ色の消しごむ",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 730,
+      "end": 755,
+      "name": "FES☆TIVE",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 755,
+      "end": 780,
+      "name": "ドラマチックレコード",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 785,
+      "end": 810,
+      "name": "Ringwanderung",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 810,
+      "end": 835,
+      "name": "INUWASI",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 835,
+      "end": 860,
+      "name": "Merry BAD TUNE.",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 870,
+      "end": 895,
+      "name": "Devil ANTHEM.",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 895,
+      "end": 920,
+      "name": "NEO JAPONISM",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 920,
+      "end": 950,
+      "name": "UtaGe!",
+      "place": "野外ステージ"
+    },
+    {
+      "start": 600,
+      "end": 620,
+      "name": "UtaGe!",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 620,
+      "end": 645,
+      "name": "パラディーク",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 645,
+      "end": 670,
+      "name": "ラナキュラ",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 670,
+      "end": 695,
+      "name": "Sweet Alley",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 695,
+      "end": 720,
+      "name": "カラフルスクリーム",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 725,
+      "end": 750,
+      "name": "PIAGRIM",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 750,
+      "end": 775,
+      "name": "selfish",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 775,
+      "end": 800,
+      "name": "KAMAITACI",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 800,
+      "end": 825,
+      "name": "myojou",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 830,
+      "end": 855,
+      "name": "HIBANA",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 855,
+      "end": 880,
+      "name": "RePLAY",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 880,
+      "end": 905,
+      "name": "キングサリ",
+      "place": "特設ステージ"
+    },
+    {
+      "start": 905,
+      "end": 935,
+      "name": "Tohkei",
+      "place": "特設ステージ"
+    }
+  ],
+  "meet": [
+    {
+      "start": 630,
+      "end": 710,
+      "name": "マリークラウン",
+      "place": "A",
+      "note": "11:45〜11:50は同一ブース重複（公式記載）"
+    },
+    {
+      "start": 705,
+      "end": 785,
+      "name": "AOAO",
+      "place": "A",
+      "note": "11:45〜11:50は同一ブース重複（公式記載）"
+    },
+    {
+      "start": 785,
+      "end": 865,
+      "name": "ドラマチックレコード",
+      "place": "A",
+      "note": "出演者告知との終了時刻差異あり（14:05との情報）。要確認"
+    },
+    {
+      "start": 865,
+      "end": 945,
+      "name": "Merry BAD TUNE.",
+      "place": "A"
+    },
+    {
+      "start": 655,
+      "end": 735,
+      "name": "衛星とカラテア",
+      "place": "B"
+    },
+    {
+      "start": 735,
+      "end": 815,
+      "name": "なみだ色の消しごむ",
+      "place": "B"
+    },
+    {
+      "start": 815,
+      "end": 895,
+      "name": "Ringwanderung",
+      "place": "B"
+    },
+    {
+      "start": 680,
+      "end": 760,
+      "name": "AKANECLUB.",
+      "place": "C"
+    },
+    {
+      "start": 760,
+      "end": 840,
+      "name": "FES☆TIVE",
+      "place": "C"
+    },
+    {
+      "start": 840,
+      "end": 920,
+      "name": "INUWASI",
+      "place": "C"
+    },
+    {
+      "start": 625,
+      "end": 685,
+      "name": "UtaGe!",
+      "place": "D"
+    },
+    {
+      "start": 700,
+      "end": 760,
+      "name": "Sweet Alley",
+      "place": "D"
+    },
+    {
+      "start": 780,
+      "end": 840,
+      "name": "selfish",
+      "place": "D"
+    },
+    {
+      "start": 860,
+      "end": 920,
+      "name": "HIBANA",
+      "place": "D"
+    },
+    {
+      "start": 935,
+      "end": 995,
+      "name": "Tohkei",
+      "place": "D",
+      "note": "終演後特典会"
+    },
+    {
+      "start": 650,
+      "end": 710,
+      "name": "パラディーク",
+      "place": "E"
+    },
+    {
+      "start": 725,
+      "end": 785,
+      "name": "カラフルスクリーム",
+      "place": "E"
+    },
+    {
+      "start": 805,
+      "end": 865,
+      "name": "KAMAITACI",
+      "place": "E"
+    },
+    {
+      "start": 885,
+      "end": 945,
+      "name": "RePLAY",
+      "place": "E"
+    },
+    {
+      "start": 675,
+      "end": 735,
+      "name": "ラナキュラ",
+      "place": "F"
+    },
+    {
+      "start": 755,
+      "end": 815,
+      "name": "PIAGRIM",
+      "place": "F"
+    },
+    {
+      "start": 830,
+      "end": 890,
+      "name": "myojou",
+      "place": "F"
+    },
+    {
+      "start": 910,
+      "end": 970,
+      "name": "キングサリ",
+      "place": "F"
+    },
+    {
+      "start": 960,
+      "end": 1040,
+      "name": "Devil ANTHEM.",
+      "place": "A〜C",
+      "note": "終演後特典会・個別ブース未確認"
+    },
+    {
+      "start": 960,
+      "end": 1040,
+      "name": "NEO JAPONISM",
+      "place": "A〜C",
+      "note": "終演後特典会・個別ブース未確認"
+    },
+    {
+      "start": 960,
+      "end": 1040,
+      "name": "UtaGe!",
+      "place": "A〜C",
+      "note": "終演後特典会・個別ブース未確認"
+    }
+  ]
+}
