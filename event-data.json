@@ -434,26 +434,23 @@
       "start": 630,
       "end": 710,
       "name": "マリークラウン",
-      "place": "A",
-      "note": "11:45〜11:50は同一ブース重複（公式記載）"
+      "place": "A"
     },
     {
-      "start": 705,
-      "end": 785,
+      "start": 715,
+      "end": 795,
       "name": "AOAO",
-      "place": "A",
-      "note": "11:45〜11:50は同一ブース重複（公式記載）"
+      "place": "A"
     },
     {
-      "start": 785,
-      "end": 865,
+      "start": 800,
+      "end": 880,
       "name": "ドラマチックレコード",
-      "place": "A",
-      "note": "出演者告知との終了時刻差異あり（14:05との情報）。要確認"
+      "place": "A"
     },
     {
-      "start": 865,
-      "end": 945,
+      "start": 885,
+      "end": 965,
       "name": "Merry BAD TUNE.",
       "place": "A"
     },
@@ -464,14 +461,14 @@
       "place": "B"
     },
     {
-      "start": 735,
-      "end": 815,
+      "start": 740,
+      "end": 820,
       "name": "なみだ色の消しごむ",
       "place": "B"
     },
     {
-      "start": 815,
-      "end": 895,
+      "start": 825,
+      "end": 905,
       "name": "Ringwanderung",
       "place": "B"
     },
@@ -482,14 +479,14 @@
       "place": "C"
     },
     {
-      "start": 760,
-      "end": 840,
+      "start": 765,
+      "end": 845,
       "name": "FES☆TIVE",
       "place": "C"
     },
     {
-      "start": 840,
-      "end": 920,
+      "start": 850,
+      "end": 930,
       "name": "INUWASI",
       "place": "C"
     },
@@ -573,22 +570,22 @@
       "place": "F"
     },
     {
-      "start": 960,
-      "end": 1040,
+      "start": 965,
+      "end": 1045,
       "name": "Devil ANTHEM.",
       "place": "A〜C",
       "note": "終演後特典会・個別ブース未確認"
     },
     {
-      "start": 960,
-      "end": 1040,
+      "start": 965,
+      "end": 1045,
       "name": "NEO JAPONISM",
       "place": "A〜C",
       "note": "終演後特典会・個別ブース未確認"
     },
     {
-      "start": 960,
-      "end": 1040,
+      "start": 965,
+      "end": 1045,
       "name": "UtaGe!",
       "place": "A〜C",
       "note": "終演後特典会・個別ブース未確認"
